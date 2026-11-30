@@ -15,7 +15,7 @@ My interests include backend engineering, full-stack applications, APIs, cloud t
 - **Tools & DevOps:** Git, GitHub Actions, Docker, Maven, CI/CD
 - **Interests:** AI Engineering, Cloud, Automation, Data Analytics
 
-## 🚀 Featured Project
+## 🚀 Featured Projects
 
 ### [OpsFlow — Operations Management System](https://github.com/ugurkaymaz/opsflow)
 
@@ -31,6 +31,10 @@ A full-stack application built with Java, Spring Boot, Vue 3, and MySQL.
 - Automated backend tests and GitHub Actions CI
 
 **Latest release:** [OpsFlow v1.0.0](https://github.com/ugurkaymaz/opsflow/releases/tag/v1.0.0)
+
+### [Nuvipello Schedule Booking](https://github.com/ugurkaymaz/nuvipello-schedule-booking)
+
+A WordPress booking plugin for appointments, tours and classes. Visitors choose an available time and group size. Staff manage capacity and approve requests from a front-end dashboard. The PHP and JavaScript source includes international phone validation, documentation and WordPress integration tests.
 
 ## 📂 Portfolio Development
 
